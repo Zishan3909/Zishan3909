@@ -11,7 +11,6 @@ A passionate Software Engineering Student and Aspiring Software Engineer from In
 - 💬 Ask me about: C++, Java, HTML, CSS, JavaScript, GitHub, and LeetCode
 - 🏆 Practicing coding problems on LeetCode
 - 📫 How to reach me: zishan3909@gmail.com
-- 🔗 GitHub: https://github.com/Zishan3909
 - 🔗 LinkedIn: www.linkedin.com/in/zishan-ali-
 
 - ⚡ Fun fact: I enjoy building projects, solving coding challenges, and continuously learning new technologies.
