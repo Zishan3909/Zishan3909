@@ -20,6 +20,10 @@ I'm a passionate Computer Science student who enjoys building projects, solving 
 - 📫 **Email:** **zishan3909@gmail.com**
 
 ---
+<img align="center" alt="GIF" height="200px" width="400px" src="https://media.tenor.com/YZPnGuPeZv8AAAAd/coding.gif" />
+
+
+---
 
 ## 🌐 Connect With Me
 
@@ -42,12 +46,6 @@ I'm a passionate Computer Science student who enjoys building projects, solving 
 
 ---
 
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Zishan3909&theme=algolia&no-frame=true&no-bg=true&margin-w=10)
-
----
-
 # 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=Zishan3909&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true)
@@ -55,16 +53,6 @@ I'm a passionate Computer Science student who enjoys building projects, solving 
 ![](https://streak-stats.demolab.com?user=Zishan3909&theme=github-dark-blue&hide_border=true)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Zishan3909&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
-
-</div>
 
 ---
 
